@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MultiViewClicker.Console/MultiViewClicker.ConsoleUI.csproj" />
+  <Project Path="MultiViewClicker.Logic/MultiViewClicker.Logic.csproj" />
+  <Project Path="MultiViewClicker.WPF/MultiViewClicker.WpfUI.csproj" />
+</Solution>
